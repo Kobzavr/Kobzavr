@@ -3,7 +3,4 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kobzavr/Kobzavr/output/github-contribution-grid-snake.svg" />
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Kobzavr/Kobzavr/output/github-contribution-grid-snake.svg" />
 </picture>
-
-### Hi, I'm Kobzavr
-
-- 🌐 [kobzavr.github.io](https://kobzavr.github.io)
+🌐 [kobzavr.github.io](https://kobzavr.github.io)
